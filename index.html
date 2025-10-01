@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frutas</title>
+    <script defer src="./js/main.js"></script>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+        <div>
+            <input type="text" id="barra-busqueda" placeholder="Buscar...">
+        </div>
+        <nav id="barra-nav"></nav>
+        <div id="contador-carrito">Carrito: 0 productos</div>
+    </header>
+
+    <main>
+        <section>
+            <div id="botones-orden">
+                <button id="ordenar-nombre">Ordenar por nombre</button>
+                <button id="ordenar-precio">Ordenar por precio</button>
+            </div>
+        </section>
+
+        <section id="contenedor-productos"></section>
+
+        <section id="contenedor-carrito"></section>
+
+        <div id="boton-vaciar-carrito">
+            <button id="vaciar-carrito">Vaciar carrito</button>
+        </div>
+
+        <div id="total-carrito"></div>
+    </main>
+
+    <footer></footer>
+</body>
+</html>

@@ -1,0 +1,133 @@
+body {
+  background-color: white;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #2a9d8f;
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#barra-busqueda {
+  padding: 5px;
+  border-radius: 4px;
+  border: 1px solid white;
+}
+
+#contador-carrito {
+  font-size: 16px;
+  
+}
+
+.card-producto {
+  border: 2px solid #2a9d8f;
+  padding: 10px;
+  width: 200px;
+  margin: 10px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 8px;
+}
+
+.card-producto img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+
+/* el border radius es para suavizar el borde, y el border none es 
+para quitar el borde que viene por defecto */
+
+.card-producto button {
+  padding: 5px 10px;
+  background-color: #2a9d8f;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#contenedor-productos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+}
+
+#contenedor-carrito ul {
+  padding: 0;
+}
+
+.bloque-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #e0f7fa;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.nombre-item {
+  margin: 0;
+}
+
+.boton-eliminar {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+#total-carrito {
+  font-size: 18px;
+  font-weight: bold;
+  color: #2a9d8f;
+  margin: 10px 20px;
+  text-align: right;
+}
+
+#botones-orden {
+  display: flex;
+  gap: 10px;
+  margin: 10px 20px;
+}
+
+/* el cursor pointer es para que se cambie el logo del cursor a la manito cuando esta encima del boton */
+
+#botones-orden button {
+  padding: 6px 12px;
+  background-color: #2a9d8f;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#boton-vaciar-carrito {
+  text-align: center;
+  margin: 10px 0;
+}
+
+#vaciar-carrito {
+  padding: 6px 12px;
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
